@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.7.0] — 2026-12-16
+
 ### Added
 - **Saved port configurations, one tile each in the sidebar.** The dialog
   now saves a port with its baud rate, data bits, stop bits, parity, flow
@@ -45,10 +47,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Changed
 - **The icon matches the other LogSquirl plugins.** The connector is centred
   and drawn with the same line width as the other plugin icons (#44).
-- **Built against the plugin API of LogSquirl 26.12.** LogSquirl 26.11 and
-  later start the plugin through `logsquirl_plugin_init_ex()` and tell it
-  which of their functions it may use; LogSquirl 26.10 starts it as before,
-  so the plugin still runs there.
+- **Requires LogSquirl 26.12.0 or later.** This release is built with the Qt of
+  LogSquirl 26.12.0 (Qt 6.12.1) and against its plugin API; an older LogSquirl
+  cannot load it.
 
 ### Fixed
 - **A default baud rate that is no number is 115200 again.** A `defaultBaud`
@@ -283,7 +284,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - CI build workflow for Linux, macOS, and Windows.
 - CI release workflow with per-platform ZIP artifacts and checksums.
 
-[Unreleased]: https://github.com/64x-lunicorn/LogSquirl-Serial/compare/v0.6.0...HEAD
+[Unreleased]: https://github.com/64x-lunicorn/LogSquirl-Serial/compare/v0.7.0...HEAD
+[0.7.0]: https://github.com/64x-lunicorn/LogSquirl-Serial/compare/v0.6.0...v0.7.0
 [0.6.0]: https://github.com/64x-lunicorn/LogSquirl-Serial/compare/v0.5.0...v0.6.0
 [0.5.0]: https://github.com/64x-lunicorn/LogSquirl-Serial/compare/v0.4.0...v0.5.0
 [0.4.0]: https://github.com/64x-lunicorn/LogSquirl-Serial/compare/v0.3.0...v0.4.0
